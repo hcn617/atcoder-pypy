@@ -1,0 +1,32 @@
+
+{
+  "name": "AtCoder PyPy 3.11",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": "..",
+    "options": ["--platform=linux/amd64"]
+  },
+  "runArgs": ["--platform=linux/amd64"],
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "overrideCommand": true,
+  "mounts": [
+    "source=atcoder-acc-config,target=/root/.config/atcoder-cli-nodejs,type=volume",
+    "source=atcoder-oj-config,target=/root/.local/share/online-judge-tools,type=volume"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "charliermarsh.ruff"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/opt/pypy/bin/python",
+        "python.analysis.extraPaths": [
+          "/opt/pypy/lib/pypy3.11/site-packages"
+        ]
+      }
+    }
+  }
+}
