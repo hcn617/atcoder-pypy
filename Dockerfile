@@ -69,3 +69,8 @@ RUN npm install --global atcoder-cli
 
 # フォーマッターとしてruffを使用
 RUN python -m pip install --no-cache-dir ruff
+
+# ojのupgrade
+RUN python -m pip install --no-cache-dir --upgrade \
+    online-judge-tools \
+    online-judge-api-client
