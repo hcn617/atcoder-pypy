@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtCoder Sample Manager</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <main>
+        <h1>AtCoder Sample Manager</h1>
+
+        <section>
+            <h2>サンプル取得</h2>
+
+            <form id="contest-form">
+                <input type="text" id="contest-name" placeholder="例: abc302" pattern="[a-zA-Z0-9_-]+" required>
+
+                <button type="submit" id="contest-button">
+                    取得する
+                </button>
+            </form>
+
+            <div id="contest-result"></div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>サンプルテスト・提出</h2>
+            <form id="test-form">
+                <input type="text" id="test-contest-name" placeholder="例: abc331" pattern="[a-zA-Z0-9_-]+" required>
+
+                <select id="problem-name" required disabled>
+                    <option value="">コンテスト名を入力してください</option>
+                </select>
+
+                <button type="submit" id="test-button" disabled>テスト実行</button>
+            </form>
+            <div id="test-result"></div>
+        </section>
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

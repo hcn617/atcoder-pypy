@@ -1,12 +1,15 @@
-
 {
   "name": "AtCoder PyPy 3.11",
   "build": {
     "dockerfile": "../Dockerfile",
     "context": "..",
-    "options": ["--platform=linux/amd64"]
+    "options": [
+      "--platform=linux/amd64"
+    ]
   },
-  "runArgs": ["--platform=linux/amd64"],
+  "runArgs": [
+    "--platform=linux/amd64"
+  ],
   "workspaceFolder": "/workspace",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
   "overrideCommand": true,
@@ -28,5 +31,6 @@
         ]
       }
     }
-  }
+  },
+  "forwardPorts": [8000]
 }
