@@ -59,3 +59,4 @@ Chromeの開発者ツールを開きます。
 
 `./test_contest.sh` で書いたコードがテストケースに通るかどうか試せます。
 
+`contests/{contest_name}/{problem_number}/main.py` の中身は、 `template.py` を使用しています。自分好みに編集してください。
