@@ -1,3 +1,9 @@
+# AtCoder PyPy Docker
+
+2026/12/03時点でAtCoderのPyPyと同じバージョン・ライブラリを使用できるDocker環境です。
+
+cloneして好きに改変して使ってください！
+
 # 環境
 
 ## Host Environment
